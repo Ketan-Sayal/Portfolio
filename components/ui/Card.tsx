@@ -9,7 +9,7 @@ import { IProject } from "@/types"
 
 const Card = ({image, title, githubLink, liveLink, tags, description, clientGithub, serverGithub}:IProject) => {
   return (
-    <SpotlightCard className="w-[330px] sm:w-[410px] p-4">
+    <SpotlightCard className="w-[310px] sm:w-[410px] p-4">
 
     <Image
       className="rounded-md"
